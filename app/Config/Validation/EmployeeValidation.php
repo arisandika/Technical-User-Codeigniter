@@ -100,12 +100,12 @@ class EmployeeValidation
         ],
         'photo' => [
             'label' => 'Foto',
-            'rules' => 'permit_empty|is_image[photo]|mime_in[photo,image/jpg,image/jpeg,image/png]|ext_in[photo,jpg,jpeg,png]|max_size[photo,2048]',
+            'rules' => 'permit_empty|is_image[photo]|mime_in[photo,image/jpg,image/jpeg,image/png]|ext_in[photo,jpg,jpeg,png]|max_size[photo,300]',
             'errors' => [
                 'is_image' => 'File yang diupload harus berupa gambar.',
                 'mime_in' => 'Format {field} tidak didukung.',
                 'ext_in' => 'Ekstensi {field} harus jpg, jpeg, atau png.',
-                'max_size' => 'Ukuran {field} tidak boleh lebih dari 2MB.'
+                'max_size' => 'Ukuran {field} tidak boleh lebih dari 300KB.'
             ]
         ],
     ];
